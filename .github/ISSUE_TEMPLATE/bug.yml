@@ -1,0 +1,34 @@
+name: "Signaler un bug / Report a bug"
+description: "Quelque chose ne marche pas / Something does not work"
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: "Version (Aide > À propos / Help > About)"
+      placeholder: "0.1.0 BETA 1"
+    validations:
+      required: true
+  - type: dropdown
+    id: systeme
+    attributes:
+      label: "Ordinateur / Computer"
+      options: ["Mac Apple Silicon", "Mac Intel", "Windows"]
+    validations:
+      required: true
+  - type: textarea
+    id: quoi
+    attributes:
+      label: "Ce que tu faisais / What you were doing"
+      description: "Les étapes pour refaire le problème / Steps to reproduce"
+    validations:
+      required: true
+  - type: textarea
+    id: attendu
+    attributes:
+      label: "Ce que tu attendais, ce qui s'est passé / What you expected, what happened"
+  - type: textarea
+    id: captures
+    attributes:
+      label: "Captures d'écran, projet .aads / Screenshots, .aads project"
+      description: "Glisse les fichiers ici / Drag files here"

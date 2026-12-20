@@ -1,0 +1,18 @@
+name: "Proposer une idée / Suggest an idea"
+description: "Une fonction, une amélioration / A feature, an improvement"
+labels: ["idée"]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: "Ton idée / Your idea"
+    validations:
+      required: true
+  - type: textarea
+    id: pourquoi
+    attributes:
+      label: "À quoi ça servirait / What it would be useful for"
+  - type: textarea
+    id: images
+    attributes:
+      label: "Croquis, exemples / Sketches, examples"
