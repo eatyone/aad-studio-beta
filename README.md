@@ -1,4 +1,4 @@
-# AAD Studio — BETA privée / private BETA
+# AAD Studio — BETA 
 
 **Français** · [English below](#english)
 
